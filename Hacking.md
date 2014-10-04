@@ -22,7 +22,7 @@ cabal test
 6. Upload to Hackage
 7. Upload docs to Hackage using https://github.com/ekmett/lens/blob/master/scripts/hackage-docs.sh
   * this step can be removed if Hackage starts building the docs automatically as it used to
-8. Tag the current HEAD with `vX.Y.Z` version (`git tag -a vX.Y.Z`, `git push --tags`)
+8. Tag the current HEAD with `direct-sqlite-X.Y.Z` version (`git tag -a direct-sqlite-X.Y.Z`, `git push --tags`)
 
 # Upgrading sqlite3
 
