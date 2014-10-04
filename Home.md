@@ -1,1 +1,1 @@
-Welcome to the direct-sqlite wiki!
+* [Contributing](https://github.com/IreneKnapp/direct-sqlite/wiki/Hacking)
