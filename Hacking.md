@@ -1,8 +1,10 @@
 # Pull request guidelines
 
-* TODO what is expected from PRs to get them merged
+* Please add automated unit tests for any new features you add.  If you don't, expect to be asked to do so in PR review.
 
 # Testing
+
+Unit tests can be mostly found in [test/Main.hs](https://github.com/IreneKnapp/direct-sqlite/blob/master/test/Main.hs).
 
 Running tests:
 
